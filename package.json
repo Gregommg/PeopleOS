@@ -1,0 +1,12 @@
+{
+  "name": "peopleos",
+  "private": true,
+  "description": "PeopleOS by OnyxTech: HR, leave, attendance and payroll preparation for employers in Kenya",
+  "scripts": {
+    "build": "npm --prefix web install && npm --prefix web run build && npm --prefix server install && npm --prefix server run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test",
+    "smoke": "npm --prefix server run smoke",
+    "platform-admin": "npm --prefix server run platform-admin --"
+  }
+}
